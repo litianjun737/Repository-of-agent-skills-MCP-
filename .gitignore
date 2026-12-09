@@ -1,0 +1,10 @@
+pending/
+__pycache__/
+*.pyc
+*.log
+*.tmp
+local/
+.env
+.env.*
+.DS_Store
+Thumbs.db

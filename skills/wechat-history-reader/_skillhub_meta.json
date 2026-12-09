@@ -1,0 +1,13 @@
+{
+  "name": "微信聊天记录导出",
+  "installedAt": 1795600458951,
+  "source": "marketplace",
+  "version": "1.1.1",
+  "skillId": "skill_2102688565017591808",
+  "pay_mode": 0,
+  "description_zh": "个人本地信息查询工具：读取使用者本人电脑上的微信聊天记录并按日期导出为 Markdown，用于查看、导出、搜索、分析某一天或某段时间的聊天记录。全程离线、不联网、不上传，不涉及任何交易或机构服务。Windows + 微信 4.x 实测通过。",
+  "description_en": "A personal, fully-local information query tool. It reads the user's own WeChat chat database on their own PC and exports it to Markdown by date, for viewing, searching and analysing their own messages. Runs entirely offline — no network requests, no upload, and no transaction or institutional service. Tested on Windows with WeChat 4.x.",
+  "iconSource": "https://openplatform-cdn.codebuddy.cn/public/32241153-c08b-4e0c-a8b3-f9532e71d841/avatar/skill/au_6b221a5c-aab.svg",
+  "iconLocalPath": "C:\\Users\\yu105\\.workbuddy\\skills\\wechat-history-reader\\_icon.svg",
+  "iconDownloadedFrom": "https://openplatform-cdn.codebuddy.cn/public/32241153-c08b-4e0c-a8b3-f9532e71d841/avatar/skill/au_6b221a5c-aab.svg"
+}

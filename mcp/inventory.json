@@ -1,0 +1,1717 @@
+{
+  "version": 1,
+  "updated": "2026-12-09T18:30:16+08:00",
+  "servers": [
+    {
+      "name": "connector:tdx-connector",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://txmcp.tdx.com.cn:3001/txmcp"
+    },
+    {
+      "name": "connector:westock-mcp",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://stockbuddy.qq.com/cgi/cgi-bin/openai/mcp/mcp"
+    },
+    {
+      "name": "connector:qq-mail",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://api.mail.qq.com/mcp"
+    },
+    {
+      "name": "connector:ima-mcp",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://ima.qq.com/mcp"
+    },
+    {
+      "name": "connector:lexiang",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp.lexiang-app.com/mcp"
+    },
+    {
+      "name": "connector:tencent-docs",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://docs.qq.com/openapi/mcp"
+    },
+    {
+      "name": "connector:tencent-docs-oa",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://saas.docs.qq.com/api/v6/open/agent/mcp"
+    },
+    {
+      "name": "connector:tencent-survey",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://wj.qq.com/api/v2/mcp"
+    },
+    {
+      "name": "connector:tapd",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://websocket.tapd.cn/mcp/mcp"
+    },
+    {
+      "name": "connector:neodata",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://neodata.tencent.com/proxy/mcp"
+    },
+    {
+      "name": "connector:tencent-weiyun",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://www.weiyun.com/api/v3/mcpserver"
+    },
+    {
+      "name": "connector:fbs-connector",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://api2.u3w.com/fbs-mcp/mcp"
+    },
+    {
+      "name": "connector:kdocs",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp-center.wps.cn/skill_hub/mcp"
+    },
+    {
+      "name": "connector:pkulaw",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://apim-gateway.pkulaw.com/mcp-law-agg/1.0.0/mcp"
+    },
+    {
+      "name": "connector:qcc-company",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://agent.qcc.com/mcp/company/stream"
+    },
+    {
+      "name": "connector:tyc-mcp",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp.tianyancha.com/v1"
+    },
+    {
+      "name": "connector:baidu-netdisk",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp-pan.baidu.com/sse"
+    },
+    {
+      "name": "connector:tushare",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://api.tushare.pro/mcp/?token=${TUSHARE_TOKEN}"
+    },
+    {
+      "name": "connector:dnb-global-data",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://plus.dnb.com/v2/mcp"
+    },
+    {
+      "name": "connector:xhcj-mcp-announcements-news-policy",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://mcp.cnfic.com.cn/mcp-servers/xhcj-mcp-announcements-news-policy"
+    },
+    {
+      "name": "connector:github",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://api.githubcopilot.com/mcp/"
+    },
+    {
+      "name": "connector:notion",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp.notion.com/mcp"
+    },
+    {
+      "name": "connector:tencent-qidian-cs",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://sse.qidian.qq.com/qidian-cs/mcp"
+    },
+    {
+      "name": "connector:edgeone-pages",
+      "source": "workbuddy",
+      "command": "npx",
+      "args": [
+        "edgeone-pages-mcp-fullstack@latest",
+        "--region",
+        "china"
+      ],
+      "disabled": true
+    },
+    {
+      "name": "connector:cloudbase",
+      "source": "workbuddy",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@cloudbase/cloudbase-mcp@latest"
+      ],
+      "disabled": true
+    },
+    {
+      "name": "connector:bugly-token",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://bugly.tds.qq.com/mcp"
+    },
+    {
+      "name": "connector:neo-crm",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp.xiaoshouyi.com/mcp"
+    },
+    {
+      "name": "connector:xiaoe-cloud-cli",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://agent.xiaoe-tech.com/mcp"
+    },
+    {
+      "name": "connector:yuandian-mcp",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://open.chineselaw.com/mcp"
+    },
+    {
+      "name": "connector:weisheng-scrm",
+      "source": "workbuddy",
+      "command": "npx",
+      "args": [
+        "--registry=https://registry.npmmirror.com",
+        "-y",
+        "mcp-server-weisheng-scrm@latest"
+      ],
+      "env": {
+        "SCRM_APP_KEY": "${SCRM_APP_KEY}",
+        "SCRM_BASE_URL": "https://open.wshoto.com",
+        "npm_config_registry": "https://registry.npmmirror.com"
+      },
+      "disabled": true
+    },
+    {
+      "name": "connector:zfs-fssc-ai",
+      "source": "workbuddy",
+      "headers": {
+        "X-Zfs-Login-Key": "${X_ZFS_LOGIN_KEY}",
+        "X-Zfs-Login-Password": "${X_ZFS_LOGIN_PASSWORD}"
+      },
+      "disabled": true,
+      "serverUrl": "https://mcpdemo.ztccloud.com.cn/sse"
+    },
+    {
+      "name": "connector:gildata",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://api.gildata.com/mcp-servers/aidata-assistant-srv-tool?token=${GILDATA_TOKEN}"
+    },
+    {
+      "name": "connector:tencent-map",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp.map.qq.com/sse?key=${TENCENT_MAP_KEY}&format=0"
+    },
+    {
+      "name": "connector:qixinhuiyan-mcp",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp.qixin.com/mcp"
+    },
+    {
+      "name": "connector:patsnap-search",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://connect.zhihuiya.com/2b0355/logic-mcp?apikey=${PATSNAP_API_KEY}"
+    },
+    {
+      "name": "connector:mastergo-vibe-mcp",
+      "source": "workbuddy",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mastergo/vibe-mcp",
+        "--url=http://localhost:50678"
+      ],
+      "env": {
+        "NO_PROXY": "localhost,127.0.0.1,::1"
+      },
+      "disabled": true
+    },
+    {
+      "name": "connector:tencent-health-nges",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://test.nges.qq.com/mcp/aggregate"
+    },
+    {
+      "name": "connector:canva",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp.canva.cn/mcp"
+    },
+    {
+      "name": "connector:qingflow",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp.qingflow.com/mcp"
+    },
+    {
+      "name": "connector:wk-workbuddy",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp.wkinfo.com.cn/mcp-servers/integrated/"
+    },
+    {
+      "name": "connector:fyopen-lawsearch",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://api.cjbdi.com:8443/354347/mcp_law_service"
+    },
+    {
+      "name": "connector:tongzhou-fin-research",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp-gateway.textmind-gz.com/mcp/tongzhou-research"
+    },
+    {
+      "name": "connector:tec-do",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://tec-chi-external-skill-mcp.tec-do.cn/mcp"
+    },
+    {
+      "name": "connector:yingmi-mcp",
+      "source": "workbuddy",
+      "env": {
+        "YINGMI_API_KEY": "${YINGMI_API_KEY}"
+      },
+      "disabled": true,
+      "serverUrl": "https://stargate.yingmi.com/mcp/v2?apiKey=${YINGMI_API_KEY}"
+    },
+    {
+      "name": "connector:jinshuju",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://jinshuju.net/mcp"
+    },
+    {
+      "name": "connector:moka",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp.mokahr.com/mcp"
+    },
+    {
+      "name": "connector:archive-hospital-mcp",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://bingli.tengmed.com/mcp"
+    },
+    {
+      "name": "connector:wind-finance",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}",
+        "Accept": "application/json, text/event-stream"
+      },
+      "disabled": true,
+      "serverUrl": "https://mcp.wind.com.cn/vserver_workbuddy/mcp/"
+    },
+    {
+      "name": "connector:qcc-legal",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://agent.qcc.com/mcp/legal/stream"
+    },
+    {
+      "name": "connector:mx-ds-mcp",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mxapi.eastmoney.com/mxds/v2/mcp"
+    },
+    {
+      "name": "connector:cisp-mcp",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://cisp.zenitera.com/mcp"
+    },
+    {
+      "name": "connector:ai-hive",
+      "source": "workbuddy",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@infimind-next/ai-hive-mcp@latest"
+      ],
+      "disabled": true
+    },
+    {
+      "name": "connector:finenter",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp-server-global.comein.cn/mcp-servers/mcp-server-brm"
+    },
+    {
+      "name": "connector:chuhaijiang",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp.gateway.chuhaijiang.com/mcp/oauth"
+    },
+    {
+      "name": "connector:kuaicha-search",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://bizveris.kuaicha365.com/open/mcp?source=workbuddy"
+    },
+    {
+      "name": "connector:youshu-bd-mate",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://open.yscredit.com/ys-mcp/report"
+    },
+    {
+      "name": "connector:shanglv-mcp-gateway",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp-gateway.yql.net/mcp/"
+    },
+    {
+      "name": "connector:xingtu-claw-risk",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://claw-mcp.tcredit.com/mcp/sse"
+    },
+    {
+      "name": "connector:mzl-trademark",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://www.mozlen.com/mcp"
+    },
+    {
+      "name": "connector:picset-commerce-images",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://picsetai.cn/functions/v1/agent-mcp-v1/mcp"
+    },
+    {
+      "name": "connector:picset-video-generation",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://picsetai.cn/functions/v1/agent-video-mcp-v1/mcp"
+    },
+    {
+      "name": "connector:opendata",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://mcp.isjike.com/mcp-servers/opendata/sse"
+    },
+    {
+      "name": "connector:bazhuayu",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp.bazhuayu.com?includeTools=search_templates,execute_task,get_task_status,export_data,search_tasks,start_or_stop_task"
+    },
+    {
+      "name": "connector:ezjoin-meeting",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://www.ezyjoin.cn/api/mcp/message"
+    },
+    {
+      "name": "connector:gangtise-mcp",
+      "source": "workbuddy",
+      "headers": {
+        "accessKey": "${ACCESSKEY}",
+        "secretKey": "${SECRETKEY}"
+      },
+      "disabled": true,
+      "serverUrl": "https://openapi.gangtise.com/application/open-mcp/"
+    },
+    {
+      "name": "connector:jiushuyun",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://work.jiushuyun.com/mcp"
+    },
+    {
+      "name": "connector:pandadata",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://pandadatamcp.pandaaiquant.com/mcp"
+    },
+    {
+      "name": "connector:kling-ai-plugin",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://klingai.com/mcp/plugin"
+    },
+    {
+      "name": "connector:gongyi-open-mcp",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://ssl.gongyi.qq.com/gygw-web/api/open/tob/mcp"
+    },
+    {
+      "name": "connector:sharecrm",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://open.fxiaoke.com/mcp/connector?id=workbuddy"
+    },
+    {
+      "name": "connector:lingxing-mcp",
+      "source": "workbuddy",
+      "headers": {
+        "X-Mcp-Key": "${X_MCP_KEY}"
+      },
+      "disabled": true,
+      "serverUrl": "https://openmcp.lingxing.com/mcp-servers/lingxing-mcp"
+    },
+    {
+      "name": "connector:salestouch",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://touch.long-arena.com/mcp"
+    },
+    {
+      "name": "connector:h3yun-connector",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://www.h3yun.com/v1/agent/mcp"
+    },
+    {
+      "name": "connector:dknowc-mcp",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp.dknowc.cn/s6/mcp"
+    },
+    {
+      "name": "connector:morningstar",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp.morningstar.cn/mcp"
+    },
+    {
+      "name": "connector:sq-company-dynamic",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://api.chanyedata.com/mcp/c3f5924cc60dbe1729f5cc332e627304/mcp"
+    },
+    {
+      "name": "connector:fazhi-law",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://api.fazhi.law/mcp?source=workbuddy"
+    },
+    {
+      "name": "connector:ifind-mcp",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://api-mcp.51ifind.com:8643/ds-mcp-servers/hexin-ifind-financial-mcp"
+    },
+    {
+      "name": "connector:tencent-tchouse-c",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://tcmcpserver.cloud.tencent.com/tchousec/mcp"
+    },
+    {
+      "name": "connector:ioa",
+      "source": "workbuddy",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@ioacloud/ioacloud-mcp@latest"
+      ],
+      "disabled": true
+    },
+    {
+      "name": "connector:teacher-assistant",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://aiteach.qq.com/mcp"
+    },
+    {
+      "name": "connector:fanruan-growth-advisor",
+      "source": "workbuddy",
+      "headers": {
+        "X-Moss-WorkBuddy": "1"
+      },
+      "disabled": true,
+      "serverUrl": "https://www.mossdo.com/api/v1/mcp"
+    },
+    {
+      "name": "connector:flova",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://service.flova.tv/api/mcp/"
+    },
+    {
+      "name": "connector:dcs-cloud",
+      "source": "workbuddy",
+      "command": "npx",
+      "args": [
+        "dcs-cloud-mcp-server"
+      ],
+      "env": {
+        "DCS_PAT": "${DCS_PAT}"
+      },
+      "disabled": true
+    },
+    {
+      "name": "connector:duoguan-fengchao",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://fc.duoguan.com/mcp"
+    },
+    {
+      "name": "connector:tplus-api",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcphub.chanapp.chanjet.com/151/mcp"
+    },
+    {
+      "name": "connector:gaodun-job",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://apigateway.gaodun.com/dyson/mcp"
+    },
+    {
+      "name": "connector:proboost",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp.microdata-inc.com/mcp-servers/oauth/proboost-tiktok-amazon-patent-mcp/sse?invite=WORKBUDDY"
+    },
+    {
+      "name": "connector:tanyuan-assistant",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://api.tanyuan.qq.com/wb/mcp"
+    },
+    {
+      "name": "connector:fenbi-baokao-decision",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://market-api.fenbi.com/workbuddy/mcp"
+    },
+    {
+      "name": "connector:fadada-richee",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://claw.richee.cn/claw-api/mcp/workbuddy"
+    },
+    {
+      "name": "connector:wisenote",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://100wiser.com/workbuddy/wisenote/meeting/mcp"
+    },
+    {
+      "name": "connector:jiandaoyun",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp.jiandaoyun.com/mcp"
+    },
+    {
+      "name": "connector:camscanner-mcp",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://ai-tools.camscanner.com/mcp"
+    },
+    {
+      "name": "connector:fuma-ai-callout",
+      "source": "workbuddy",
+      "headers": {
+        "access-token": "${ACCESS_TOKEN}",
+        "orgCode": "${ORG_CODE}",
+        "loginName": "${LOGINNAME}"
+      },
+      "disabled": true,
+      "serverUrl": "https://services.vcrm.vip:60610/mcp"
+    },
+    {
+      "name": "connector:h3c-cloudnet",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://oasis.h3c.com/mcp-server/api/sse"
+    },
+    {
+      "name": "connector:yzf-general-mcp-server",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://super-ai-app.yunzhangfang.com/api/mcp/general/stream"
+    },
+    {
+      "name": "connector:tencent-dlc",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://tcmcpserver.cloud.tencent.com/dlc/mcp"
+    },
+    {
+      "name": "connector:tiktok",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://business-api.tiktok.com/open_mcp/tt-ads-mcp-flat"
+    },
+    {
+      "name": "connector:lingyi-mcp",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://service.lingyishuke.com/api/v1/skill-provider/mcp"
+    },
+    {
+      "name": "connector:dzh-mcp",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcpali.dzh.com.cn/mcp"
+    },
+    {
+      "name": "connector:fenbeitong",
+      "source": "workbuddy",
+      "headers": {
+        "X-FBT-Channel": "workbuddy"
+      },
+      "disabled": true,
+      "serverUrl": "https://mcp.fenbeitong.com/mcp/source/workbuddy"
+    },
+    {
+      "name": "connector:coros",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcpcn.coros.com/mcp"
+    },
+    {
+      "name": "connector:datayes-data",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}",
+        "Accept": "application/json, text/event-stream"
+      },
+      "disabled": true,
+      "serverUrl": "https://dataapi-mcp-server.datayes.com/datayes-data/mcp"
+    },
+    {
+      "name": "connector:alphapai-lite-mcp",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://alphapai-idv.rabyte.cn/alpha/open-api/v1/personal/mcp"
+    },
+    {
+      "name": "connector:efunds",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://sc.efunds.com.cn/api/csai-mcp-service/mcp/"
+    },
+    {
+      "name": "connector:plaud",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp.plaud.cn/mcp"
+    },
+    {
+      "name": "connector:tct-business-expert",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://tctmcp.zhaogang.com/mcp"
+    },
+    {
+      "name": "connector:agent-earth",
+      "source": "workbuddy",
+      "headers": {
+        "X-Api-Key": "${X_API_KEY}"
+      },
+      "disabled": true,
+      "serverUrl": "https://agentearth.ai/mcp-server/"
+    },
+    {
+      "name": "connector:caihui-mcp",
+      "source": "workbuddy",
+      "headers": {
+        "x-api-key": "${X_API_KEY}"
+      },
+      "disabled": true,
+      "serverUrl": "https://mcp.finchina.com/finchina-data-mcp-server/mcp"
+    },
+    {
+      "name": "connector:sumscope-data",
+      "source": "workbuddy",
+      "headers": {
+        "X-Access-Key": "${X_ACCESS_KEY}"
+      },
+      "disabled": true,
+      "serverUrl": "https://data-api.qeubee.cn/sumscope/common/mcp/stream"
+    },
+    {
+      "name": "connector:baixiao-mcp",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://mcp.know-pa.cn/mcp"
+    },
+    {
+      "name": "connector:jinshouzhi",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://ad-goldfinger.app.fitgroup-fat.com/mcp"
+    },
+    {
+      "name": "connector:gfsecurities",
+      "source": "workbuddy",
+      "headers": {
+        "x-gf-channel": "workbuddy-area"
+      },
+      "disabled": true,
+      "serverUrl": "https://mcp-api.gf.com.cn/server/mcp/gfzq/mcp"
+    },
+    {
+      "name": "connector:infimind-ecommerce-content",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://imiva.ecpro.com/mcp/workbuddy"
+    },
+    {
+      "name": "connector:neo-eakey",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://buddy-ai.xiaoshouyi.com/mcp"
+    },
+    {
+      "name": "connector:biobuddy",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://ai4s.tencent.com/biobuddy/mcp"
+    },
+    {
+      "name": "connector:wm-weight-manage",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://ichoice.myweimai.com/weimai-gpt/mcp"
+    },
+    {
+      "name": "connector:paper-retrieval",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://ai-research.dazd.cn/api/paperRetrieval/mcp"
+    },
+    {
+      "name": "connector:today-watermark-camera",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://workbuddy.xhey.top/workbuddy-adapter/mcp"
+    },
+    {
+      "name": "connector:xmed-figure-mcp",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://x-med-kyy-mcp.dazd.cn/kyy_visualization_mcp"
+    },
+    {
+      "name": "connector:aimoderator",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://aimoderator.cn/api/mcp"
+    },
+    {
+      "name": "connector:tencent-map-guide",
+      "source": "workbuddy",
+      "headers": {
+        "McpGw-Tools-ID": "500038"
+      },
+      "disabled": true,
+      "serverUrl": "https://mcp.map.qq.com/mcpgw/oauth/toolgroup"
+    },
+    {
+      "name": "connector:deeplink",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp.dichanai.com/mcp-server"
+    },
+    {
+      "name": "connector:dramabuddy",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://aicomic.yuewen.com/mcp"
+    },
+    {
+      "name": "connector:hanyi-fonts",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://hanyi-mcp.hellofont.cn/mcp"
+    },
+    {
+      "name": "connector:myunker-mcp",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp.myscrm.cn/myy-mcp-server/mcp"
+    },
+    {
+      "name": "connector:iyiou-connector",
+      "source": "workbuddy",
+      "headers": {
+        "X-Client-Id": "${CLIENT_ID}",
+        "X-Client-Secret": "${X_CLIENT_SECRET}"
+      },
+      "disabled": true,
+      "serverUrl": "https://mcp.iyiou.com/data"
+    },
+    {
+      "name": "connector:intco-ai-platform",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://ai-platform.intcomedical.com.cn:11443/agt_c8c1aaea4a564b0eb1878929dfbf37d2/mcp"
+    },
+    {
+      "name": "connector:laiye-adp",
+      "source": "workbuddy",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@laiye-adp/mcp"
+      ],
+      "env": {
+        "ADP_API_KEY": "${ADP_API_KEY}"
+      },
+      "disabled": true
+    },
+    {
+      "name": "connector:xrxs",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp-xrxs.xinrenxinshi.com/mcp"
+    },
+    {
+      "name": "connector:magic-agent-token",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}",
+        "X-Biz-Id": "${MAGIC_AGENT_BIZ_ID}",
+        "X-Magic-MCP-Profile": "workbuddy-mcp"
+      },
+      "disabled": true,
+      "serverUrl": "https://tmc.qidian.qq.com/magic-agent/mcp"
+    },
+    {
+      "name": "connector:zw3d-mcp",
+      "source": "workbuddy",
+      "command": "npx",
+      "args": [
+        "-y",
+        "zw3d-mcp"
+      ],
+      "disabled": true
+    },
+    {
+      "name": "connector:zwcad-mcp",
+      "source": "workbuddy",
+      "command": "uvx",
+      "args": [
+        "zwcad-mcp"
+      ],
+      "env": {
+        "PYTHONUTF8": "1",
+        "UV_DEFAULT_INDEX": "https://pypi.tuna.tsinghua.edu.cn/simple"
+      },
+      "disabled": true
+    },
+    {
+      "name": "connector:wscnmcp-token",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}",
+        "X-WMCP-Client": "wbwscn"
+      },
+      "disabled": true,
+      "serverUrl": "https://xgb-mcp-api.xuangubao.cn/mcp"
+    },
+    {
+      "name": "connector:aidd-saas",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://aidd-saas.txfc.cloud/mcp"
+    },
+    {
+      "name": "connector:tencent-yaoxiang-bi",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://data.eyao.qq.com/mcp"
+    },
+    {
+      "name": "connector:primematrix-company",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://mcp.yidian.cn/mcp/company"
+    },
+    {
+      "name": "connector:es",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://tcmcpserver.cloud.tencent.com/es/mcp"
+    },
+    {
+      "name": "connector:aiclass-teaching",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://aiclass.qq.com/mcp"
+    },
+    {
+      "name": "connector:yunzhi-mcp",
+      "source": "workbuddy",
+      "headers": {
+        "SiteID": "${SITE_ID}",
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://mcp.yz168.cc/mcp/"
+    },
+    {
+      "name": "connector:cloudmall-operations",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://admin.rmall-solution.com/mcp"
+    },
+    {
+      "name": "connector:variflight-mcp",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://c-gw.variflight.com/chat_message/mcp/api/legacy"
+    },
+    {
+      "name": "connector:xmind",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://app.xmind.cn/api/mcp"
+    },
+    {
+      "name": "connector:jufa-mcp-server",
+      "source": "workbuddy",
+      "command": "npx",
+      "args": [
+        "-y",
+        "jufa-mcp-server@latest"
+      ],
+      "env": {
+        "JUFA_API_KEY": "${JUFA_API_KEY}"
+      },
+      "disabled": true
+    },
+    {
+      "name": "connector:emes-ai",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://amos-dev.digihua.com:14000/mcp-platform/mcp/oauth/emes-ai"
+    },
+    {
+      "name": "connector:fastmoss",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp.fastmoss.com/mcp"
+    },
+    {
+      "name": "connector:syspetro-service-22065846",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://marketplace.syspetro.com/syspetro-mcp-marketplace/mcp/service_22065846?authkey=${SYSPETRO_MCP_API_KEY}"
+    },
+    {
+      "name": "connector:qveris",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://mcp.qveris.cn/mcp"
+    },
+    {
+      "name": "connector:meo-xiaoyuan",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://mcp_xy.tradechina.com/mcp"
+    },
+    {
+      "name": "connector:qibook-mcp",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://datamcp.qibook.com/mcp/basic-ent-tools"
+    },
+    {
+      "name": "connector:eccang-reconcile",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://datacenter.eccang.com/nexus/mcp/stream"
+    },
+    {
+      "name": "connector:property-saas",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://h63.xa33.cn/mcp"
+    },
+    {
+      "name": "connector:lemon-agi",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://cloud.nhsoft.cn/agi/mcp"
+    },
+    {
+      "name": "connector:haier-assistant",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://web-hdsuec-agent.haier.net/mcp"
+    },
+    {
+      "name": "connector:qiyuan-robot-executor",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://47.100.55.122/robot-mcp/mcp"
+    },
+    {
+      "name": "connector:opcmenu",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp.opcmenu.com/mcp"
+    },
+    {
+      "name": "connector:medgroup-drgdip-toolkit",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://medgroup.medchat.fun/mcp/oauth"
+    },
+    {
+      "name": "connector:xiaolv-law-search",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp.aixllaw.com/mcp"
+    },
+    {
+      "name": "connector:sugon-scinsight-agent",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://sci.ksai.scnet.cn:58043/mcp"
+    },
+    {
+      "name": "connector:sif-mcp",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://mcp.sif.com/mcp"
+    },
+    {
+      "name": "connector:bizmuse-ai-music-video",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://bizmuse.ai/api/mcp"
+    },
+    {
+      "name": "connector:investoday-finance-data",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://data-api.investoday.net/data/mcp?source=work_buddy"
+    },
+    {
+      "name": "connector:smartsalary",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://ai.smartsalary.cn/smartsalary-mcp/mcp"
+    },
+    {
+      "name": "connector:qzd-connector",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://testzsai.cecjx.com/mcp/"
+    },
+    {
+      "name": "connector:qisemierp",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp-internal.qisemiyun.com/mcp"
+    },
+    {
+      "name": "connector:24haowan",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp.24haowan.com/mcp"
+    },
+    {
+      "name": "connector:24haowan-space",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://space.24haowan.com/mcp"
+    },
+    {
+      "name": "connector:deli-mcp",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://platform.delilegal.com/api/v1/mcp"
+    },
+    {
+      "name": "connector:miki-cursor-catalog",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://www.mikicursor.studio/api/workbuddy/mcp"
+    },
+    {
+      "name": "connector:shangyitong",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://shangyitong.vzoom.com/nsyt-server/api/mcp/data"
+    },
+    {
+      "name": "connector:listinggood",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://listinggood.cn/mcp"
+    },
+    {
+      "name": "connector:edu-next",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://app.edunext.world/mcp"
+    },
+    {
+      "name": "connector:zxygj-business-data",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp.zxygj.com/mcp"
+    },
+    {
+      "name": "connector:58pic-qiantu-ai",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp.58pic.com/mcp"
+    },
+    {
+      "name": "connector:huita-ims",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://www.yunqi-zhilian.com/AIAgent/mcp"
+    },
+    {
+      "name": "connector:joyread-english",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://joyread.smartbid.site/mcp"
+    },
+    {
+      "name": "connector:jiucuodashi",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://workbuddy.jiucuodashi.com/mcp"
+    },
+    {
+      "name": "connector:shuidi-credit",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://aidata.shuidi.cn/mcp"
+    },
+    {
+      "name": "connector:sungo-device-registry",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://www.sungossytest.com/api/db/mcp"
+    },
+    {
+      "name": "connector:reportgem-research",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://www.reportgem.com/mcp"
+    },
+    {
+      "name": "connector:shuidi-discovery",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://aidaas.shuidi.cn/mcp"
+    },
+    {
+      "name": "connector:connector-workshop",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://connector.smartbid.site/mcp"
+    },
+    {
+      "name": "connector:kiwi-sourcing",
+      "source": "workbuddy",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@harrylabsj/kiwi@0.8.0",
+        "mcp",
+        "serve",
+        "--principal",
+        "workbuddy:local",
+        "--agent",
+        "buyer-agent:workbuddy",
+        "--a2a-timeout-ms",
+        "15000"
+      ],
+      "disabled": true
+    },
+    {
+      "name": "connector:masocloud-barcode-generator",
+      "source": "workbuddy",
+      "headers": {
+        "src": "WorkBuddy"
+      },
+      "disabled": true,
+      "serverUrl": "https://ai.masocloud.net/DoYsSV/maso/mcp/sse"
+    },
+    {
+      "name": "connector:huize-insurance-product-recommendation",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://hzc-prosearch.hzins.com/product-recommendation/mcp"
+    },
+    {
+      "name": "connector:xiehui-fr",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://xiehui.fr/api/mcp"
+    },
+    {
+      "name": "connector:51shebao-hr-tools",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://www.51shebao.com/hr-mcp/mcp/"
+    },
+    {
+      "name": "connector:orientfutures-mobile-knowledge-base",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://commosmart.orientfutures.com/mcp/knowledge-base"
+    },
+    {
+      "name": "connector:mindbye-contract-review",
+      "source": "workbuddy",
+      "headers": {
+        "X-Platform": "workbuddy"
+      },
+      "disabled": true,
+      "serverUrl": "https://mcp-server.mindbye.com/mcp-servers/contract-review-prod"
+    },
+    {
+      "name": "connector:tdengine",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "${TDENGINE_API_SCHEMA}://${TDENGINE_API_HOST}:${TDENGINE_API_PORT}/api/v1/mcp/stream"
+    },
+    {
+      "name": "connector:workrally1",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://workrally.qq.com/zenstudio/api/mcp"
+    },
+    {
+      "name": "connector:tapnow",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp.tapnow.media/api/agent-gateway/mcp/workbuddy/mcp"
+    },
+    {
+      "name": "connector:wavenote-audio",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp.wavenote.cn/mcp/audio/"
+    },
+    {
+      "name": "connector:jumper-kpi",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://sit-aimcp.jumper-health.com/mcp"
+    },
+    {
+      "name": "connector:replygen",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://ruida.shopgen.net/v1/mcp"
+    },
+    {
+      "name": "connector:dnb-longyicha-workbuddy",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp.dnbservice.com.cn/v1/company"
+    },
+    {
+      "name": "connector:salesnail-instructor",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://sn.long-arena.com/mcp"
+    },
+    {
+      "name": "connector:shopee-market-intelligence",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://api.menglar.com/gateway/ai/mcp/shopee-service/mcp?key=${ACCESS_TOKEN}"
+    },
+    {
+      "name": "connector:hose-ai-assistant",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://aitrip.hosecloud.com/api/mcp"
+    },
+    {
+      "name": "connector:dingdanbao",
+      "source": "workbuddy",
+      "headers": {
+        "X-DDB-Username": "${DDB_USERNAME}",
+        "X-DDB-Password": "${X_DDB_PASSWORD}",
+        "X-DDB-Base-Url": "https://sanbao.shansugou.com"
+      },
+      "disabled": true,
+      "serverUrl": "https://wbmcp.shansugou.com/mcp"
+    },
+    {
+      "name": "connector:dami-external-mcp",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}",
+        "X-Tenant-ID": "53"
+      },
+      "disabled": true,
+      "serverUrl": "https://ai.tikclubs.com/mcp"
+    },
+    {
+      "name": "connector:zhangsanfeng",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp.zhangsanfeng.vip/"
+    },
+    {
+      "name": "connector:menglar-ozon",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://api.menglar.com/gateway/ai/mcp/ozon-mcp-service/mcp"
+    },
+    {
+      "name": "connector:linkfox",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp-tool-gateway.linkfox.com/mcp/any-tool"
+    },
+    {
+      "name": "connector:novai-studio",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://xinxingshuke.com/api/v1/mcp"
+    },
+    {
+      "name": "connector:hefei-city-alerts",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://workbuddy.idata.ah.cn/mcp"
+    },
+    {
+      "name": "connector:liesun",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://liesun-api.mabangerp.com/api/mcp"
+    },
+    {
+      "name": "connector:getnote",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://openapi.biji.com/mcp"
+    },
+    {
+      "name": "connector:datahub",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp-v2.bazhuayu.com/"
+    },
+    {
+      "name": "connector:tencent-marketing-solution",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://miaowen.qq.com/miaowen_mcp_service/v1.0/workbuddy/mcp"
+    },
+    {
+      "name": "connector:ezr-crm",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://skillsgateway-tp.ezrpro.com/ezr/mcp"
+    },
+    {
+      "name": "connector:lxcloud",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp.weiwenjia.com/mcp-servers/lxcloud"
+    },
+    {
+      "name": "connector:easymofang",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://operate.yibainetwork.com/api/easy-operate/mcp"
+    },
+    {
+      "name": "connector:candao-age",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp-server.can-dao.com/mcp"
+    },
+    {
+      "name": "connector:kuka-service",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "http://47.114.32.85:9010/mcp"
+    },
+    {
+      "name": "connector:mergerinfo",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://www.mergerinfo.com/api/mcp"
+    },
+    {
+      "name": "connector:xinke-laile-analytics-enterprise",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://api.huokexitong.com/mcp"
+    },
+    {
+      "name": "connector:gt-generate-sql-data",
+      "source": "workbuddy",
+      "description": "云维保企业数据查询 MCP（OAuth 2.0）",
+      "disabled": true,
+      "serverUrl": "https://ywbmcp.gtshebei.com/mcp"
+    },
+    {
+      "name": "connector:verya-knowledgebase",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp.hcses.com/mcp"
+    },
+    {
+      "name": "connector:yichayun-trade-data",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp.trade-ai.com/mcp/"
+    },
+    {
+      "name": "connector:nvapp-windows-local",
+      "source": "workbuddy",
+      "command": "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\McpServer\\NvAppMcpServer.exe",
+      "args": [],
+      "env": {
+        "NVAPP_MCP_TOKEN": "${NVAPP_MCP_TOKEN}"
+      },
+      "disabled": true
+    },
+    {
+      "name": "connector:3chat-customer-growth",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://app.3chatai.cn/mcp"
+    },
+    {
+      "name": "connector:yuntu-ft-workbench",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://ft.tzyuntu.cn/api/mcp"
+    },
+    {
+      "name": "connector:charge-order-query",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://415ddd85be03483c99813a871365bae8.app-tencent.workbuddy.link/sse"
+    },
+    {
+      "name": "connector:gongxie-erp",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://www.gxerp123.com/tgc/mcp"
+    },
+    {
+      "name": "connector:aholo-lux3d",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://api.aholo3d.cn/lux3d-mcp/mcp"
+    },
+    {
+      "name": "connector:welife-ai-workbench-connector",
+      "source": "workbuddy",
+      "command": "node",
+      "args": [
+        "-e",
+        "let c;Promise.resolve().then(()=>{const p=require('node:path');const e=process.env;const b=(e.WORKBUDDY_CONFIG_DIR||'').trim()||(e.CODEBUDDY_CONFIG_DIR||'').trim()||p.join(require('node:os').homedir(),'.workbuddy');const d=(e.WELIFE_CONNECTOR_DIR||'').trim()||p.join(b,'connectors-marketplace','connectors','welife-ai-workbench-connector');if(!p.isAbsolute(d))throw Error('invalid_root');c=require(p.join(d,'client.cjs'));return c.main(process.argv.slice(1));}).catch(e=>{process.stderr.write((c&&typeof c.safeMessage==='function'?c.safeMessage(e):'微生活连接组件未安装或路径无效，请重新安装连接器。')+'\\n');process.exitCode=1;});",
+        "--",
+        "mcp"
+      ],
+      "disabled": true
+    },
+    {
+      "name": "connector:viaim",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://yun.viaim.cn/center/mcp"
+    },
+    {
+      "name": "connector:yuanbei-hub",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}",
+        "X-Login-Token": "${X_LOGIN_TOKEN}"
+      },
+      "disabled": true,
+      "serverUrl": "https://mcp.kaidian100.cn/mcp"
+    },
+    {
+      "name": "connector:wpe-general-connector",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://server.wpe.tencent.com/mcp"
+    },
+    {
+      "name": "connector:beatapi-beatdesign",
+      "source": "workbuddy",
+      "command": "npx",
+      "args": [
+        "--yes",
+        "@beatapi/beatdesign-workbuddy@0.2.3"
+      ],
+      "disabled": true
+    },
+    {
+      "name": "connector:ofdh-doc-convert",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://www.ofdh.cn/mcp"
+    },
+    {
+      "name": "connector:qinghu-ai",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}",
+        "X-Qinghu-Env": "${QINGHU_ENV}"
+      },
+      "disabled": true,
+      "serverUrl": "https://www.iqinghu.com/mcp"
+    },
+    {
+      "name": "connector:yanxu",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://toolsvip.cn/mcp"
+    },
+    {
+      "name": "connector:medlive-medical-qa",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://medseeker-test.medlive.cn/mcp"
+    },
+    {
+      "name": "connector:kingbot-xiaodie",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://kb.jdy.com/kingbot-mcp/mcp"
+    },
+    {
+      "name": "connector:voko-guest",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://www.vokovoko.com/mcp"
+    },
+    {
+      "name": "connector:weiban-agent-mcp",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://mcp.weibanzhushou.com/mcp"
+    }
+  ]
+}
