@@ -180,7 +180,7 @@ def collect_skills() -> list[str]:
             dst = SKILLS / src.name
             if dst.exists():
                 continue
-            shutil.copytree(src, dst)
+            shutil.copytree(src, dst, ignore=shutil.ignore_patterns(".git", "__pycache__"))
             added.append(src.name)
     return sorted(set(added))
 
