@@ -1,4 +1,5 @@
 pending/
+.workbuddy/memory/automations/
 __pycache__/
 *.pyc
 *.log
