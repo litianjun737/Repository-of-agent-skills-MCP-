@@ -21,6 +21,7 @@ REGISTRY = MCP_DIR / "registry.json"
 INVENTORY = MCP_DIR / "inventory.json"
 INDEX = HUB / "INDEX.md"
 PENDING = HUB / "pending"
+LOCAL_EXCLUSIONS = HUB / "local" / "definition-exclusions.json"
 MANAGED_START = "# >>> agent-hub managed >>>"
 MANAGED_END = "# <<< agent-hub managed <<<"
 WB_MARKER = "<!-- agent-hub-managed -->"
@@ -39,9 +40,12 @@ def run_git(*args: str, check: bool = True) -> str:
     return p.stdout.strip()
 
 
-def commit_push(message: str) -> bool:
-    run_git("add", "-A")
-    if not run_git("status", "--porcelain"):
+def commit_push(message: str, paths: list[str] | None = None) -> bool:
+    if paths:
+        run_git("add", "--", *paths)
+    else:
+        run_git("add", "-A")
+    if not run_git("diff", "--cached", "--name-only"):
         print("[git] 没有需要提交的变更")
         return False
     run_git("commit", "-m", message)
@@ -141,7 +145,7 @@ def init() -> None:
     print(link_file(codex_rules, rule, f"本文件由 agent-hub 管理。每次会话开始请先读取 {rule} 并遵守其中规则。\n"))
     print(link_file(ag_rules, rule, f"本文件由 agent-hub 管理。全局规则：@[agent-hub 全局规则]({rule.as_posix()})\n"))
 
-    skill_dirs = [HOME / ".agents" / "skills", HOME / ".gemini" / "config" / "skills", HOME / ".workbuddy" / "skills"]
+    skill_dirs = [HOME / ".agents" / "skills", HOME / ".codex" / "skills", HOME / ".gemini" / "config" / "skills", HOME / ".workbuddy" / "skills", HOME / ".zcode" / "skills"]
     for src in SKILLS.iterdir():
         if not src.is_dir() or not (src / "SKILL.md").exists():
             continue
@@ -170,7 +174,8 @@ def init() -> None:
 
 def collect_skills() -> list[str]:
     added: list[str] = []
-    roots = [HOME / ".agents" / "skills", HOME / ".gemini" / "config" / "skills", HOME / ".workbuddy" / "skills"]
+    # 只收集用户自有技能：WorkBuddy skills 目录由应用市场管理，不复制入库（规则 3.1）
+    roots = [HOME / ".agents" / "skills", HOME / ".codex" / "skills", HOME / ".gemini" / "config" / "skills", HOME / ".zcode" / "skills"]
     for root in roots:
         if not root.exists():
             continue
@@ -305,11 +310,13 @@ def definition_pairs() -> list[tuple[Path, list[Path]]]:
         pairs.append((HUB / "agents" / "workbuddy" / name, personal_memory_files() if name == "MEMORY.md" else [
             p.parent / name for p in personal_memory_files()
         ]))
-    return pairs
+    excluded = {e.get("target") for e in load_json(LOCAL_EXCLUSIONS, {}).get("exclude", []) if isinstance(e, dict)}
+    return [(target, locals_) for target, locals_ in pairs if target.relative_to(HUB).as_posix() not in excluded]
 
 
 def check_definitions() -> list[Path]:
     created: list[Path] = []
+    PENDING.mkdir(parents=True, exist_ok=True)
     stamp = dt.datetime.now().strftime("%Y%m%d-%H%M")
     for target, locals_ in definition_pairs():
         if not target.exists():
@@ -348,7 +355,7 @@ def approve(path: Path) -> None:
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(body.lstrip("\n"), encoding="utf-8")
     update_index()
-    commit_push(f"用户确认后同步全局 agent 定义: {target_rel}")
+    commit_push(f"用户确认后同步全局 agent 定义: {target_rel}", [target_rel, "INDEX.md"])
     path.unlink()
     print("[approve] 已应用并归档:", target_rel)
 
@@ -395,6 +402,7 @@ def main() -> None:
     sub = parser.add_subparsers(dest="cmd", required=True)
     sub.add_parser("init")
     sub.add_parser("collect")
+    sub.add_parser("daily")
     sub.add_parser("render")
     sub.add_parser("check")
     sub.add_parser("status")
@@ -416,7 +424,14 @@ def main() -> None:
             for p in created:
                 print("  -", p)
             sys.exit(2)
-        commit_push("chore: 同步新增 skill / MCP")
+        commit_push("chore: 同步新增 skill / MCP", ["skills", "mcp", "tools", "INDEX.md"])
+    elif args.cmd == "daily":
+        added_skills = collect_skills()
+        added_mcp, inv_count = collect_mcp()
+        update_index()
+        print("[daily] 新技能:", added_skills or "无")
+        print("[daily] 新 MCP:", added_mcp or "无", "| 盘点总数:", inv_count)
+        commit_push("chore: 每日同步新增 skill / MCP", ["skills", "mcp", "tools", "INDEX.md"])
     elif args.cmd == "render":
         render()
         update_index()

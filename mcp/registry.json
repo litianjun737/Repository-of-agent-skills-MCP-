@@ -4,10 +4,55 @@
     {
       "name": "horizon",
       "command": "uv",
-      "args": ["run", "--project", "D:\\Workbuddy\\Workbuddy Data\\2026-12-10-21-35-15\\Horizon", "horizon-mcp"],
+      "args": [
+        "run",
+        "--project",
+        "D:\\Workbuddy\\Workbuddy Data\\2026-12-10-21-35-15\\Horizon",
+        "horizon-mcp"
+      ],
       "disabled": false,
       "description": "Horizon AI 情报雷达：抓取/打分/筛选/增强/日报生成流水线，12 工具 + 7 资源",
       "source": "workbuddy-user"
+    },
+    {
+      "name": "rea",
+      "source": "codex",
+      "command": "C:\\Users\\admin\\Documents\\Codex\\tools\\node-v24.22.1\\node.exe",
+      "args": [
+        "C:\\Users\\admin\\Documents\\Codex\\tools\\rea-agents\\node_modules\\rea-agents\\scripts\\rea.mjs",
+        "mcp"
+      ],
+      "disabled": true
+    },
+    {
+      "name": "windows-mcp",
+      "source": "codex",
+      "command": "E:\\AI练习\\微信AI读取\\.windows-mcp-runtime\\venv\\Scripts\\python.exe",
+      "args": [
+        "-m",
+        "windows_mcp",
+        "serve",
+        "--transport",
+        "stdio",
+        "--tools",
+        "Snapshot,Screenshot,DisplayInventory,App,Click,Type,Scroll,Move,Shortcut,Wait,WaitFor,MultiSelect,MultiEdit"
+      ],
+      "env": {
+        "ANONYMIZED_TELEMETRY": "false"
+      },
+      "disabled": true
+    },
+    {
+      "name": "agenthub_horizon",
+      "source": "codex",
+      "command": "uv",
+      "args": [
+        "run",
+        "--project",
+        "D:\\Workbuddy\\Workbuddy Data\\2026-12-10-21-35-15\\Horizon",
+        "horizon-mcp"
+      ],
+      "disabled": true
     }
   ]
 }

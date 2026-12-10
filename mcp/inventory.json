@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10T18:18:48+08:00",
+  "updated": "2026-12-10T22:01:46+08:00",
   "servers": [
     {
       "name": "connector:tdx-connector",
@@ -1712,6 +1712,309 @@
       },
       "disabled": true,
       "serverUrl": "https://mcp.weibanzhushou.com/mcp"
+    },
+    {
+      "name": "connector:uupt",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://api-open.uupt.com/mcp/order?source=workbuddy"
+    },
+    {
+      "name": "connector:youzan-workbuddy",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://claw.youzan.com/mcp/sse/v1"
+    },
+    {
+      "name": "connector:yixiaoke",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://call.yixiaoke.net/mcp"
+    },
+    {
+      "name": "connector:sesunfox-gateway",
+      "source": "workbuddy",
+      "headers": {
+        "X-Client-Id": "${CLIENT_ID}",
+        "X-Client-Secret": "${X_CLIENT_SECRET}"
+      },
+      "disabled": true,
+      "serverUrl": "https://ai.jubaozan.cn/mcp/"
+    },
+    {
+      "name": "connector:leads-cloud-crm",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://mcp.leadscloud.com/mcp"
+    },
+    {
+      "name": "connector:yunzhi-campus",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://nb.xiaoyuanhao.com/yunzhi-mcp/api/mcp/workbuddy/mcp"
+    },
+    {
+      "name": "connector:erhao-hr",
+      "source": "workbuddy",
+      "headers": {
+        "X-HR-KEY": "${X_HR_KEY}"
+      },
+      "disabled": true,
+      "serverUrl": "https://ai-gateway.2haohr.com/mcp"
+    },
+    {
+      "name": "connector:xuanpian-schedule",
+      "source": "workbuddy",
+      "headers": {
+        "X-Api-Key": "${X_API_KEY}",
+        "token": "${TOKEN}"
+      },
+      "disabled": true,
+      "serverUrl": "https://xuanpianpro.com/mcp"
+    },
+    {
+      "name": "connector:uptgai-manager",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://uptg.upinai.com/mcp"
+    },
+    {
+      "name": "connector:realtrace",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://realtrace.cangxuandata.com/mcp"
+    },
+    {
+      "name": "connector:yunjing-crm-analytics",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://agent.yunjingzhi.com/yunjingcrmsys/mcp"
+    },
+    {
+      "name": "connector:duoguan-ge",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://wbmcp.geoniu.cn/mcp"
+    },
+    {
+      "name": "connector:duoguan-course",
+      "source": "workbuddy",
+      "headers": {
+        "X-Duoguan-Account": "${DUOGUAN_ACCOUNT}",
+        "X-Duoguan-Password": "${X_DUOGUAN_PASSWORD}"
+      },
+      "disabled": true,
+      "serverUrl": "https://course.flashnet.cn/workbuddy/mcp"
+    },
+    {
+      "name": "connector:xiaoliebian-scrm",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://w.xiaoliebian.com/api/demo-wechat-work/mcp/scrm"
+    },
+    {
+      "name": "connector:chainlon-geo-mcp",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://geo.chainlon.pro/mcp"
+    },
+    {
+      "name": "connector:lawyerone",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://connector.365lawhelp.com/workbuddy/lawerone/mcp"
+    },
+    {
+      "name": "connector:kiwi-merchant",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://merchant.kiwi.harrylabsj.com/mcp"
+    },
+    {
+      "name": "connector:ckjr-mcp-wb",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://open-mcp.ckjr001.com/mcp"
+    },
+    {
+      "name": "connector:grain-print",
+      "source": "workbuddy",
+      "command": "npx",
+      "args": [
+        "-y",
+        "grain-print-mcp@1.0.1"
+      ],
+      "env": {
+        "GRAIN_TOKEN": "${GRAIN_TOKEN}",
+        "GRAIN_API_URL": "${GRAIN_API_BASE}",
+        "GRAIN_TLS_INSECURE": "0"
+      },
+      "disabled": true
+    },
+    {
+      "name": "connector:dbzq-connector-tool",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://ics.nesc.cn/mcp-servers/aidata-assistant-srv-tool"
+    },
+    {
+      "name": "connector:wanfang-literature-search-download-oauth",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://api.wfdata.com/mcp/wf-search-download"
+    },
+    {
+      "name": "connector:timem-space",
+      "source": "workbuddy",
+      "headers": {
+        "X-API-Key": "${X_API_KEY}"
+      },
+      "disabled": true,
+      "serverUrl": "https://api.space.timem.cloud/mcp/"
+    },
+    {
+      "name": "connector:cmwa-quote",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://t.cmwachina.com/its-enquiry-wx/mcp"
+    },
+    {
+      "name": "connector:huodingdong-erp",
+      "source": "workbuddy",
+      "headers": {
+        "X-Mcp-Key": "${X_MCP_KEY}"
+      },
+      "disabled": true,
+      "serverUrl": "https://mcp.huodingdong.com/mcp"
+    },
+    {
+      "name": "connector:jihua-ai-studio",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp.ijihua.cn/mcp"
+    },
+    {
+      "name": "connector:lawaken-memory",
+      "source": "workbuddy",
+      "headers": {
+        "X-Lawaken-MCP-Key": "${X_LAWAKEN_MCP_KEY}"
+      },
+      "disabled": true,
+      "serverUrl": "https://api.lawaken.com/api/memory/mcp"
+    },
+    {
+      "name": "connector:vox-teacher",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp.17zuoye.com/mcp"
+    },
+    {
+      "name": "connector:knot",
+      "source": "workbuddy",
+      "headers": {
+        "X-Knot-Knowledge-Scope": "selectable"
+      },
+      "disabled": true,
+      "serverUrl": "https://knowledge.mcp.it.woa.com"
+    },
+    {
+      "name": "connector:zhenghe-data-tk-assistant",
+      "source": "workbuddy",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "disabled": true,
+      "serverUrl": "https://mcp.zhenghedata.com/mcp"
+    },
+    {
+      "name": "connector:zxt-openapi-platform",
+      "source": "workbuddy",
+      "headers": {
+        "x-jxp-open-id": "${JXP_OPEN_ID}",
+        "x-jxp-open-key": "${X_JXP_OPEN_KEY}"
+      },
+      "disabled": true,
+      "serverUrl": "https://mcp.quandianfapiao.com/mcp"
+    },
+    {
+      "name": "connector:dingteam-suite",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://mcp.dingteam.com/endpoint/okr"
+    },
+    {
+      "name": "connector:yihook",
+      "source": "workbuddy",
+      "disabled": true,
+      "serverUrl": "https://app.yihook.cn/api/mcp"
+    },
+    {
+      "name": "horizon",
+      "source": "workbuddy-user",
+      "command": "uv",
+      "args": [
+        "run",
+        "--project",
+        "D:\\Workbuddy\\Workbuddy Data\\2026-12-10-21-35-15\\Horizon",
+        "horizon-mcp"
+      ],
+      "description": "Horizon AI 情报雷达：抓取/打分/筛选/增强/日报生成流水线，12 工具 + 7 资源",
+      "disabled": false
+    },
+    {
+      "name": "rea",
+      "source": "codex",
+      "command": "C:\\Users\\admin\\Documents\\Codex\\tools\\node-v24.22.1\\node.exe",
+      "args": [
+        "C:\\Users\\admin\\Documents\\Codex\\tools\\rea-agents\\node_modules\\rea-agents\\scripts\\rea.mjs",
+        "mcp"
+      ]
+    },
+    {
+      "name": "windows-mcp",
+      "source": "codex",
+      "command": "E:\\AI练习\\微信AI读取\\.windows-mcp-runtime\\venv\\Scripts\\python.exe",
+      "args": [
+        "-m",
+        "windows_mcp",
+        "serve",
+        "--transport",
+        "stdio",
+        "--tools",
+        "Snapshot,Screenshot,DisplayInventory,App,Click,Type,Scroll,Move,Shortcut,Wait,WaitFor,MultiSelect,MultiEdit"
+      ],
+      "env": {
+        "ANONYMIZED_TELEMETRY": "false"
+      }
+    },
+    {
+      "name": "agenthub_horizon",
+      "source": "codex",
+      "command": "uv",
+      "args": [
+        "run",
+        "--project",
+        "D:\\Workbuddy\\Workbuddy Data\\2026-12-10-21-35-15\\Horizon",
+        "horizon-mcp"
+      ]
     }
   ]
 }
