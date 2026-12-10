@@ -1,4 +1,13 @@
 {
   "version": 1,
-  "servers": []
+  "servers": [
+    {
+      "name": "horizon",
+      "command": "uv",
+      "args": ["run", "--project", "D:\\Workbuddy\\Workbuddy Data\\2026-12-10-21-35-15\\Horizon", "horizon-mcp"],
+      "disabled": false,
+      "description": "Horizon AI 情报雷达：抓取/打分/筛选/增强/日报生成流水线，12 工具 + 7 资源",
+      "source": "workbuddy-user"
+    }
+  ]
 }
