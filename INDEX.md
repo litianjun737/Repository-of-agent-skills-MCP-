@@ -1,7 +1,7 @@
 # agent-hub 当前清单
 
-最后更新：2026-12-10T22:23:36+08:00
-仓库：`https://github.com/litianjun737/Repository-of-agent-skills-MCP-.git`
+最后更新：2026-12-11T08:44:37+08:00
+仓库：`git@github.com:litianjun737/Repository-of-agent-skills-MCP-.git`
 
 ## Skills（用户自有，已软链到三端）
 
