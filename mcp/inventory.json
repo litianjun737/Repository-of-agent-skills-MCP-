@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-11T08:44:37+08:00",
+  "updated": "2026-12-11T22:00:53+08:00",
   "servers": [
     {
       "name": "connector:tdx-connector",
@@ -2007,6 +2007,43 @@
     },
     {
       "name": "agenthub_horizon",
+      "source": "codex",
+      "command": "uv",
+      "args": [
+        "run",
+        "--project",
+        "D:\\Workbuddy\\Workbuddy Data\\2026-12-10-21-35-15\\Horizon",
+        "horizon-mcp"
+      ]
+    },
+    {
+      "name": "agenthub_rea",
+      "source": "codex",
+      "command": "C:\\Users\\admin\\Documents\\Codex\\tools\\node-v24.22.1\\node.exe",
+      "args": [
+        "C:\\Users\\admin\\Documents\\Codex\\tools\\rea-agents\\node_modules\\rea-agents\\scripts\\rea.mjs",
+        "mcp"
+      ]
+    },
+    {
+      "name": "agenthub_windows-mcp",
+      "source": "codex",
+      "command": "E:\\AI练习\\微信AI读取\\.windows-mcp-runtime\\venv\\Scripts\\python.exe",
+      "args": [
+        "-m",
+        "windows_mcp",
+        "serve",
+        "--transport",
+        "stdio",
+        "--tools",
+        "Snapshot,Screenshot,DisplayInventory,App,Click,Type,Scroll,Move,Shortcut,Wait,WaitFor,MultiSelect,MultiEdit"
+      ],
+      "env": {
+        "ANONYMIZED_TELEMETRY": "false"
+      }
+    },
+    {
+      "name": "agenthub_agenthub_horizon",
       "source": "codex",
       "command": "uv",
       "args": [
