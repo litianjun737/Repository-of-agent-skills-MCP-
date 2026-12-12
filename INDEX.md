@@ -18,7 +18,7 @@
 - `reverse-engineer-anything`
 - `wechat-history-reader`
 
-外部技能（由软件管理、未复制入库）：`ego-browser`（软链到 `~/.local/share/ego/ego-skills`）；WorkBuddy 市场技能约 268 项。
+外部技能（由软件管理、未复制入库）：`ego-browser`（软链到 `~/.local/share/ego/ego-skills`）；`grill-me`（WorkBuddy 市场安装到 `~/.workbuddy/skills/grill-me`，源自 GitHub `mattpocock/skills`，MIT，全局生效）；WorkBuddy 市场技能约 269 项。
 
 ## MCP
 
