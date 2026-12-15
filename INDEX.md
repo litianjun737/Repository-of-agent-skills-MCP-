@@ -1,19 +1,38 @@
 # agent-hub 当前清单
 
-最后更新：2026-12-15T08:40:29+08:00
+最后更新：2026-12-15T18:03:47+08:00
 仓库：`git@github.com:litianjun737/Repository-of-agent-skills-MCP-.git`
 
 ## Skills（用户自有，已软链到三端）
 
 - `apple-design`
+- `architect`
+- `arena`
+- `benchmark-checklist`
+- `bro`
 - `cli-anything`
 - `cli-hub-meta-skill`
+- `codebase-design`
+- `correct`
+- `create-verification-skill`
 - `directing-stickman-videos`
+- `domain-modeling`
 - `ego-browser`
 - `ev-charger-weekly-report`
+- `grilling`
+- `handoff`
 - `horizon`
+- `how`
 - `ima-skill`
 - `ima-skills`
+- `improve-codebase-architecture`
+- `in-your-own-words`
+- `interrogate`
+- `maintain-verification-skill`
+- `matt-tdd`
+- `matt-teach`
+- `no-comments`
+- `no-prose`
 - `paseo`
 - `paseo-advisor`
 - `paseo-committee`
@@ -21,8 +40,47 @@
 - `paseo-help`
 - `paseo-plugin`
 - `pdf-pro-translator`
+- `poteto-mode`
+- `principle-attack-the-premise`
+- `principle-boundary-discipline`
+- `principle-build-the-lever`
+- `principle-encode-lessons-in-structure`
+- `principle-exhaust-the-design-space`
+- `principle-experience-first`
+- `principle-explain-the-number`
+- `principle-fix-root-causes`
+- `principle-foundational-thinking`
+- `principle-guard-the-context-window`
+- `principle-laziness-protocol`
+- `principle-make-operations-idempotent`
+- `principle-migrate-callers-then-delete-legacy-apis`
+- `principle-minimize-reader-load`
+- `principle-model-the-domain`
+- `principle-never-block-on-the-human`
+- `principle-outcome-oriented-execution`
+- `principle-prove-it-works`
+- `principle-redesign-from-first-principles`
+- `principle-separate-before-serializing-shared-state`
+- `principle-sequence-verifiable-units`
+- `principle-subtract-before-you-add`
+- `principle-test-behavior-not-implementation`
+- `principle-type-system-discipline`
+- `reframe`
+- `retro`
 - `reverse-engineer-anything`
+- `setup-matt-pocock-skills`
+- `sharpen`
+- `show-me-your-work`
+- `swarm`
+- `tdd`
+- `teach`
+- `technical-writing`
+- `to-spec`
+- `to-tickets`
+- `unslop`
 - `wechat-history-reader`
+- `why`
+- `writing-for-agents`
 
 外部技能（由软件管理、未复制入库）：`ego-browser`（软链到 `~/.local/share/ego/ego-skills`）；WorkBuddy 市场技能约 268 项。
 
